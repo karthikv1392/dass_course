@@ -1,0 +1,17 @@
+title: Design and Analysis of Software Systems
+short_title: DASS
+description: Course website for Design and Analysis of Software Systems
+url: "https://karthikv1392.github.io"
+baseurl: "/dass_course"
+
+markdown: kramdown
+permalink: pretty
+sass:
+  style: compressed
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+

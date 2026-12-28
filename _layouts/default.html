@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ site.description }}">
+    <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.data.course.short_title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="site-shell">
+      <aside class="site-sidebar" aria-label="Course navigation">
+        <a class="brand" href="{{ '/' | relative_url }}">
+          <span class="brand-mark">{{ site.data.course.short_title }}</span>
+          <span class="brand-name">{{ site.data.course.title }}</span>
+        </a>
+
+        <div class="course-meta">
+          <span>{{ site.data.course.term }}</span>
+          {% if site.data.course.course_code != "" %}<span>{{ site.data.course.course_code }}</span>{% endif %}
+          <span>{{ site.data.course.institution }}</span>
+        </div>
+
+        <nav class="nav-list">
+          {% for item in site.data.navigation %}
+            <a class="nav-link{% if page.url == item.url %} is-active{% endif %}" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+          {% endfor %}
+        </nav>
+
+        <footer class="sidebar-footer">
+          <span>Course website</span>
+          <span>Maintained in Markdown</span>
+        </footer>
+      </aside>
+
+      <main id="main-content" class="site-main">
+        <div class="content-wrap">
+          {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+          {% if page.title %}<h1>{{ page.title }}</h1>{% endif %}
+          {{ content }}
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
+

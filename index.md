@@ -5,36 +5,32 @@ eyebrow: Course website
 ---
 
 <div class="hero">
-  <div>
-    <h1>{{ site.data.course.title }}</h1>
-    <p class="lede">A central place for the course plan, lectures, assignments, project information, policies, schedule, and resources.</p>
-  </div>
-  <div class="hero-note">
-    <strong>{{ site.data.course.term }}</strong>
-    <p>{{ site.data.course.institution }} · Course materials will be published here as the course progresses.</p>
-  </div>
+  <p class="course-kicker">{{ site.data.course.short_title }} · {{ site.data.course.term }} · {{ site.data.course.institution }}</p>
+  <h1>{{ site.data.course.title }}</h1>
+  <p class="lede">Welcome. This is where the course team will keep the current plan, weekly material, deadlines, and other information for the semester.</p>
 </div>
 
 ## Start here
 
-<div class="card-grid">
-  <a class="card" href="{{ '/plan/' | relative_url }}">
-    <h3>Course plan</h3>
-    <p>Topics, learning outcomes, and the overall course structure.</p>
+<div class="quick-links">
+  <a class="quick-link" href="{{ '/plan/' | relative_url }}">
+    <span class="quick-number">01</span>
+    <span><strong>Course plan</strong><small>Topics, learning outcomes, and the overall course structure.</small></span>
+    <span class="quick-arrow" aria-hidden="true">↗</span>
   </a>
-  <a class="card" href="{{ '/lectures/' | relative_url }}">
-    <h3>Lectures</h3>
-    <p>Notes, slides, recordings, and class materials.</p>
+  <a class="quick-link" href="{{ '/lectures/' | relative_url }}">
+    <span class="quick-number">02</span>
+    <span><strong>Lectures</strong><small>Notes, slides, recordings, and class materials.</small></span>
+    <span class="quick-arrow" aria-hidden="true">↗</span>
   </a>
-  <a class="card" href="{{ '/calendar/' | relative_url }}">
-    <h3>Calendar</h3>
-    <p>Important dates, deadlines, and course milestones.</p>
+  <a class="quick-link" href="{{ '/calendar/' | relative_url }}">
+    <span class="quick-number">03</span>
+    <span><strong>Calendar</strong><small>Important dates, deadlines, and course milestones.</small></span>
+    <span class="quick-arrow" aria-hidden="true">↗</span>
   </a>
 </div>
 
 ## Course updates
 
-<div class="notice">
-  <p>Announcements and updates will appear here as the course content is finalized.</p>
-</div>
+<p class="notice">Announcements and updates will appear here as the course progresses.</p>
 

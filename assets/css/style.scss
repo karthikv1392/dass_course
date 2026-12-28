@@ -1,0 +1,219 @@
+---
+---
+
+:root {
+  --ink: #17202a;
+  --muted: #65717d;
+  --paper: #f7f8f6;
+  --panel: #ffffff;
+  --line: #dce2e5;
+  --accent: #086f73;
+  --accent-soft: #e4f1ef;
+  --warm: #d97941;
+  --shadow: 0 18px 50px rgba(23, 32, 42, 0.08);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+
+a { color: var(--accent); }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  padding: 0.65rem 1rem;
+  color: #fff;
+  background: var(--ink);
+}
+
+.skip-link:focus { left: 1rem; z-index: 10; }
+
+.site-shell {
+  display: grid;
+  grid-template-columns: 18rem minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.site-sidebar {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem 1.5rem;
+  color: #eff8f7;
+  background: #123c40;
+}
+
+.brand {
+  display: grid;
+  gap: 0.85rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0.8rem;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.brand-name {
+  max-width: 13rem;
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.course-meta {
+  display: grid;
+  gap: 0.15rem;
+  margin: 1.4rem 0 2rem;
+  color: #b8d3d2;
+  font-size: 0.82rem;
+}
+
+.nav-list { display: grid; gap: 0.15rem; }
+
+.nav-link {
+  padding: 0.5rem 0.65rem;
+  border-radius: 0.45rem;
+  color: #d8ecea;
+  font-size: 0.92rem;
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.nav-link.is-active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.sidebar-footer {
+  display: grid;
+  gap: 0.2rem;
+  margin-top: auto;
+  padding-top: 2rem;
+  color: #9fc1bf;
+  font-size: 0.76rem;
+}
+
+.site-main { min-width: 0; }
+
+.content-wrap {
+  width: min(100% - 3rem, 62rem);
+  margin: 0 auto;
+  padding: 5rem 0 6rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+h1 {
+  max-width: 44rem;
+  margin: 0 0 2rem;
+  font-size: clamp(2.5rem, 6vw, 4.9rem);
+  letter-spacing: -0.04em;
+}
+
+h2 { margin-top: 3rem; font-size: 2rem; }
+h3 { font-size: 1.35rem; }
+
+p, ul, ol { max-width: 45rem; }
+
+.lede {
+  max-width: 42rem;
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(15rem, 0.65fr);
+  gap: 3rem;
+  align-items: end;
+  margin-bottom: 4rem;
+}
+
+.hero-note {
+  padding: 1.2rem 1.25rem;
+  border-left: 3px solid var(--warm);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+}
+
+.hero-note strong { display: block; margin-bottom: 0.35rem; }
+.hero-note p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  min-height: 10rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--panel);
+  text-decoration: none;
+}
+
+.card:hover,
+.card:focus { border-color: var(--accent); box-shadow: var(--shadow); }
+.card h3 { margin: 0 0 0.45rem; color: var(--ink); }
+.card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+
+.notice {
+  margin: 2rem 0;
+  padding: 1rem 1.2rem;
+  border-radius: 0.6rem;
+  background: var(--accent-soft);
+}
+
+.notice p { margin: 0; }
+
+.prose-list { padding-left: 1.3rem; }
+
+@media (max-width: 800px) {
+  .site-shell { display: block; }
+  .site-sidebar { padding: 1.25rem; }
+  .brand { grid-template-columns: auto 1fr; align-items: center; }
+  .brand-mark { width: 2.75rem; height: 2.75rem; }
+  .course-meta { margin: 1rem 0; }
+  .nav-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sidebar-footer { display: none; }
+  .content-wrap { width: min(100% - 2rem, 62rem); padding: 3rem 0 4rem; }
+  .hero, .card-grid { grid-template-columns: 1fr; }
+  h1 { font-size: clamp(2.5rem, 13vw, 4rem); }
+}
+

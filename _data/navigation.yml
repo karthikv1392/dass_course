@@ -1,0 +1,21 @@
+- title: Home
+  url: /
+- title: Course team
+  url: /team/
+- title: Course plan
+  url: /plan/
+- title: Lectures
+  url: /lectures/
+- title: Assignments
+  url: /assignments/
+- title: Course project
+  url: /project/
+- title: Policy
+  url: /policy/
+- title: Tutorials
+  url: /tutorials/
+- title: Calendar
+  url: /calendar/
+- title: Resources
+  url: /resources/
+
